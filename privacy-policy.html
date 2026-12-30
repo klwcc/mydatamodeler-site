@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — My Data Modeler | 隐私政策 — My Data Modeler</title>
+<style>
+  :root {
+    --text: #1d1d1f;
+    --text-dim: #6e6e73;
+    --accent: #0071e3;
+    --bg: #ffffff;
+    --card-bg: #f5f5f7;
+    --border: #d2d2d7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #f5f5f7;
+      --text-dim: #a1a1a6;
+      --accent: #2997ff;
+      --bg: #1d1d1f;
+      --card-bg: #2c2c2e;
+      --border: #424245;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    margin: 0;
+    padding: 0;
+    line-height: 1.65;
+  }
+  .container { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
+  h1 { font-size: 28px; font-weight: 700; margin: 0 0 8px; }
+  .subtitle { color: var(--text-dim); font-size: 15px; margin: 0; }
+  .effective { display: inline-block; margin-top: 12px; padding: 4px 12px; background: var(--card-bg); border-radius: 12px; font-size: 13px; color: var(--text-dim); }
+  section { margin-bottom: 28px; }
+  h2 { font-size: 19px; font-weight: 600; margin: 0 0 10px; }
+  .zh { color: var(--text-dim); font-size: 14.5px; margin-top: 6px; }
+  p { margin: 0 0 10px; font-size: 15.5px; }
+  ul { margin: 0 0 10px; padding-left: 22px; font-size: 15.5px; }
+  li { margin-bottom: 6px; }
+  .highlight { background: var(--card-bg); border-left: 3px solid var(--accent); padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+  .highlight p { margin: 0; font-weight: 500; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 20px; color: var(--text-dim); font-size: 13.5px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>Privacy Policy <span style="font-weight:400;color:var(--text-dim)">/</span> 隐私政策</h1>
+  <p class="subtitle">My Data Modeler(macOS application, Bundle ID: cc.klw.mydatamodeler)</p>
+  <span class="effective">Effective date / 生效日期:2026-12-22</span>
+</header>
+
+<div class="highlight">
+  <p><strong>Summary / 摘要:</strong> My Data Modeler does not collect any personal information. There is no account system, no telemetry, and no analytics SDK. All your data stays on your own device.
+  <br>My Data Modeler 不收集任何个人信息:无账号体系、无遥测、无统计 SDK。您的所有数据均保存在您自己的设备上。</p>
+</div>
+
+<section>
+  <h2>1. Information We Do Not Collect / 我们不收集的信息</h2>
+  <p>We do not collect, transmit, or store any personal information. The app has no account system, no registration, no telemetry, no usage statistics, and no third-party analytics or crash-reporting SDKs.</p>
+  <p class="zh">我们不收集、不传输、不存储任何个人信息。本应用无账号体系、无注册、无遥测、无使用统计、无第三方分析或崩溃上报 SDK。</p>
+</section>
+
+<section>
+  <h2>2. Data Storage / 数据存储</h2>
+  <p>Model files, preferences, and credentials you create or enter are stored exclusively on your device. Credentials are encrypted with the system keychain. Model files use built-in container encryption. We operate no servers and have no access to your data.</p>
+  <p class="zh">您创建或输入的模型文件、偏好设置与凭据均仅保存在您的设备上;凭据经系统密钥环加密,模型文件采用内置容器加密。我们不运营任何服务器,无法访问您的数据。</p>
+</section>
+
+<section>
+  <h2>3. AI Features (Bring Your Own Key) / AI 功能(自带密钥)</h2>
+  <p>The AI assistant is optional and uses an endpoint that you configure yourself. Your prompts and the context of the model file you select are sent <strong>only from your device to the AI service endpoint you configure</strong>. The developer does not collect, retain, or relay this data.</p>
+  <p class="zh">AI 助手为可选功能,使用您自行配置的服务端点。您的提示词与所选模型文件上下文<strong>仅从您的设备发送至您自行配置的 AI 服务端点</strong>;开发者不收集、不留存、不中转该数据。</p>
+</section>
+
+<section>
+  <h2>4. Third-Party AI Services / 第三方 AI 服务</h2>
+  <p>When you connect to a third-party AI endpoint, that service's own terms of service and privacy policy apply to the data you send to it. Please review them and evaluate the service yourself.</p>
+  <p class="zh">当您连接第三方 AI 端点时,发送至该端点的数据适用该服务自身的服务条款与隐私政策。请自行查阅并评估该服务。</p>
+</section>
+
+<section>
+  <h2>5. Database Import / 数据库导入</h2>
+  <p>The database import feature connects <strong>directly from your device</strong> to the database server you specify (DB2, MySQL, PostgreSQL, openGauss, SQL Server, Oracle, DM, KingbaseES, etc.), using the host, port, and credentials you enter. No database traffic passes through any developer server.</p>
+  <p class="zh">数据库导入功能<strong>从您的设备直连</strong>您指定的数据库服务器(DB2、MySQL、PostgreSQL、openGauss、SQL Server、Oracle、达梦、KingbaseES 等),使用您输入的主机、端口与凭据。任何数据库流量均不经开发者服务器。</p>
+</section>
+
+<section>
+  <h2>6. MCP Server (Localhost Only) / MCP 服务(仅本机)</h2>
+  <p>The app can optionally run a local MCP (Model Context Protocol) service bound to 127.0.0.1 (localhost) only, with token authentication. It is not exposed to any external network and can be turned off at any time in Settings.</p>
+  <p class="zh">应用可选运行一个仅绑定 127.0.0.1(本机回环)的本地 MCP(Model Context Protocol)服务,带令牌认证。它不对任何外部网络暴露,可随时在设置中关闭。</p>
+</section>
+
+<section>
+  <h2>7. Network Usage / 网络使用</h2>
+  <p>The app makes outbound network connections only for: (a) the AI endpoint you configure, (b) the database servers you specify, and (c) the optional localhost MCP service. There is no developer-operated server, no ad network, and no background data collection.</p>
+  <p class="zh">应用仅因以下原因产生对外网络连接:(a) 您配置的 AI 端点;(b) 您指定的数据库服务器;(c) 可选的本机 MCP 服务。不存在开发者运营的服务器、广告网络或后台数据采集。</p>
+</section>
+
+<section>
+  <h2>8. Children's Privacy / 儿童隐私</h2>
+  <p>The app is a professional database modeling tool and is not directed to children. Because we collect no personal information from anyone, no special handling applies.</p>
+  <p class="zh">本应用为专业数据库建模工具,不面向儿童。由于我们不向任何人收集个人信息,不涉及特殊处理。</p>
+</section>
+
+<section>
+  <h2>9. Data Retention and Deletion / 数据保留与删除</h2>
+  <p>All data resides on your device. Deleting your model files and preferences in the app completes deletion; there is no cloud residue. Uninstalling the app removes its stored data.</p>
+  <p class="zh">所有数据均在您的设备上。在应用内删除模型文件与偏好设置即完成删除,无云端残留。卸载应用即移除其存储数据。</p>
+</section>
+
+<section>
+  <h2>10. Changes to This Policy / 政策更新</h2>
+  <p>We may update this policy from time to time; the effective date above will be revised accordingly. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+  <p class="zh">我们可能不时更新本政策,生效日期将相应修订。变更后再继续使用应用即视为接受更新后的政策。</p>
+</section>
+
+<section>
+  <h2>11. Contact / 联系方式</h2>
+  <p>If you have questions about this privacy policy, please contact us at: <a href="mailto:klwcc1314@gmail.com">klwcc1314@gmail.com</a></p>
+  <p class="zh">如您对本隐私政策有任何疑问,请联系:<a href="mailto:klwcc1314@gmail.com">klwcc1314@gmail.com</a></p>
+</section>
+
+<footer>
+  <p>© 2026 My Data Modeler (cc.klw.mydatamodeler). This policy applies to the macOS application distributed via the Mac App Store.<br>
+  © 2026 My Data Modeler (cc.klw.mydatamodeler)。本政策适用于通过 Mac App Store 分发的 macOS 应用程序。</p>
+</footer>
+
+</div>
+</body>
+</html>
